@@ -44,7 +44,7 @@ const emailVerificationMailgenContent = (username, verificationUrl) => {
       action: {
         instructions:
           "To verify your email please click on the following button",
-        action: {
+        button: {
           color: "#22BC66",
           text: "Verify your email",
           link: verificationUrl,
