@@ -45,7 +45,7 @@ const userSchema = new Schema(
     refreshToken: {
       type: String,
     },
-    forgotPassword: {
+    forgotPasswordToken: {
       type: String,
     },
     forgotPasswordExpiry: {

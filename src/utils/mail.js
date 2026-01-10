@@ -61,15 +61,20 @@ const forgotPasswordMailgenContent = (username, passwordResetUrl) => {
     body: {
       name: username,
       intro: "We got request to reset the password of your account",
-      action: {
-        instructions:
-          "To reset your password click on the following button or link",
-        action: {
-          color: "#22BC66",
-          text: "Verify your email",
-          link: passwordResetUrl,
+      action: [
+        {
+          instructions:
+            "To reset your password click on the following button or link",
+          button: [
+            {
+              color: "#22BC66",
+              text: "Verify your email",
+              link: passwordResetUrl,
+              fallback: `If the button does not work, copy and paste this link into your browser:\n${passwordResetUrl}`,
+            },
+          ],
         },
-      },
+      ],
       outro:
         "Need help, pr have question? Just reply to this email, we'd love to help.",
     },
